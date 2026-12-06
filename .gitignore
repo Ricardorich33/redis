@@ -1,0 +1,4 @@
+deploy/.env
+deploy/backups/
+*.local
+
